@@ -1,0 +1,7 @@
+services:
+  vue-app:
+    build: .
+    ports:
+      - "8086:80"
+    restart: unless-stopped
+    container_name: my-vue-app
